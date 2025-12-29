@@ -1,0 +1,14 @@
+# secrets
+*.txt
+OPENAI*
+*API*KEY*
+
+# python cache
+__pycache__/
+
+# browser / selenium
+chrome_data/
+
+# config & db (機密の可能性あり)
+config/
+db/
